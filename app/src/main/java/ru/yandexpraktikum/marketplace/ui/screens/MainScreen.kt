@@ -141,15 +141,15 @@ fun ProductCard(
     onClick: () -> Unit,
     onAddToCart: () -> Unit
 ) {
-    val actionLabel = stringResource(R.string.main_product_card_custom_action_label, product.name)
+    val labelText = stringResource(R.string.add_product_to_cart_label, product.name)
     Card(
         modifier = modifier
             .fillMaxWidth()
             .semantics {
-                contentDescription = "Product ${product.name}"
+                contentDescription = product.name
                 customActions = listOf(
                     CustomAccessibilityAction(
-                        label = actionLabel,
+                        label = labelText,
                         action = {
                             onAddToCart()
                             true
@@ -200,7 +200,7 @@ fun ProductCard(
                     contentDescription = stringResource(R.string.add_to_cart),
                     modifier = Modifier
                         .clickable(
-                            onClickLabel = stringResource(R.string.main_shopping_cart_icon_label, product.name)
+                            onClickLabel = stringResource(R.string.add_product_to_cart_label, product.name)
                         ) {
                             onAddToCart()
                         }

@@ -9,6 +9,5 @@
     <string name="search">Поиск</string>
 
     <string name="main_searchbar_description">Введите слово в поисковую строку</string>
-    <string name="main_product_card_custom_action_label">Добавить товар в корзину</string>
-    <string name="main_shopping_cart_icon_label">Добавить продукт %1$s в корзину</string>
+    <string name="add_product_to_cart_label">Добавить %1$s в корзину</string>
 </resources>
